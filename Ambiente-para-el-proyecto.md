@@ -22,7 +22,7 @@ Si tienes Windows como tu sistema operativo tienes al menos tres opciones para u
 
 En cualquiera de esos casos, una muy buena opción de sistema operativo para partir es [Ubuntu](http://www.ubuntu.com).
 
-Existe una última opción para quienes utilicen Windows, bajo lo que se conoce como Windows Subsystem for Linux. **No garantizamos que funcione libre de errores** Sin embargo, pruebas preliminares parecen indicar que es posible desarrollar el proyecto con esta herramienta. [Puedes ver documentación al respecto aquí](Windows-Subsystem-for-Linux).
+Existe una última opción para quienes utilicen Windows, bajo lo que se conoce como Windows Subsystem for Linux. **No garantizamos que funcione libre de errores**. Sin embargo, pruebas preliminares parecen indicar que es posible desarrollar el proyecto con esta herramienta. [Puedes ver documentación al respecto aquí](Windows-Subsystem-for-Linux).
 
 # Herramientas
 
