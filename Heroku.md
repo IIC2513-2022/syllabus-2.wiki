@@ -1,0 +1,3 @@
+[Heroku](https://www.heroku.com/) es una [plataforma como servicio](https://en.wikipedia.org/wiki/Platform_as_a_service) de computación en la Nube que soporta distintos lenguajes de programación.
+
+Durante el curso utilizaremos este servicio para publicar las aplicaciones que se desarrollan en ambiente de producción. En [este enlace](https://www.heroku.com/nodejs) encontrarán una guía para configurar el deploy de una aplicación Node.js en Heroku.
